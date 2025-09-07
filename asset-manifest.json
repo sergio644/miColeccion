@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/miColeccion/static/css/main.edb34539.css",
+    "main.js": "/miColeccion/static/js/main.ee57c467.js",
+    "index.html": "/miColeccion/index.html",
+    "main.edb34539.css.map": "/miColeccion/static/css/main.edb34539.css.map",
+    "main.ee57c467.js.map": "/miColeccion/static/js/main.ee57c467.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.edb34539.css",
+    "static/js/main.ee57c467.js"
+  ]
+}
